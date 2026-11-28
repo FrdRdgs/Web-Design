@@ -1,0 +1,9 @@
+[submodule "05-projetos/flappy-alien"]
+	path = 05-projetos/flappy-alien
+	url = https://github.com/FrdRdgs/FlappyAlien.git
+[submodule "05-projetos/upx-hub"]
+	path = 05-projetos/upx-hub
+	url = https://github.com/Web-Dot-Comma/UPX-Hub.git
+[submodule "05-projetos/recipe-book"]
+	path = 05-projetos/recipe-book
+	url = https://github.com/FrdRdgs/Recipe-Book.git
